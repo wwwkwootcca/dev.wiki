@@ -1,5 +1,5 @@
+***
 Welcome to the www.kwootc.ca dev wiki!
-
 ***
 Wiki Editing: https://www.mediawiki.org/wiki/Help:Contents
 ***
